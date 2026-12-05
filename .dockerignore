@@ -1,0 +1,6 @@
+.git
+.idea
+*.mp4
+*.test
+*.exe
+.env

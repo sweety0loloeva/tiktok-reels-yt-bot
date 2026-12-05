@@ -1,0 +1,7 @@
+services:
+  media-bot:
+    build: .
+    container_name: tiktok-reels-yt-bot
+    restart: unless-stopped
+    environment:
+      - BOT_TOKEN=${BOT_TOKEN}
